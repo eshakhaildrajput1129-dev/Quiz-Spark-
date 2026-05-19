@@ -85,15 +85,18 @@
             justify-content: center;
             flex-wrap: wrap;
             gap: 30px;
+            
+            
         }
 
         .subject-box{
             width: 220px;
+            
             padding: 30px 20px;
             background: white;
             border-radius: 15px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            transition: 0.3s;
+            transition: 0.3s;box-shadow: 0px 0px 4px gray;
         }
 
         .subject-box:hover{
@@ -114,11 +117,34 @@
             cursor: pointer;
             font-size: 16px;
             transition: 0.3s;
+            width: 100px;
         }
 
         .subject-box button:hover{
-            background: #cf6d17;
-        }
+            /* background: #cf6d17; */
+            
+        background-color: aliceblue;
+        color: #e67e22;
+     }
+        
+     .btn{
+        display: inline-block;
+        padding: 10px 20px;
+         background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: center;
+  background-color: #cf6d17;
+     }
+     .btn:hover{
+        background-color: aliceblue;
+        color: #e67e22;
+     }
 
     </style>
 </head>
@@ -145,32 +171,47 @@
 
             <div class="subject-box">
                 <h2>English</h2>
-                <button>Start Quiz</button>
+                
+             <a href="english quiz.html" class="btn">Start Quiz</a>
             </div>
 
             <div class="subject-box">
                 <h2>Computer</h2>
-                <button>Start Quiz</button>
+                <a href="computer quiz.html">
+                 <button type="submit"class="subject-box button">Start Quiz
+                       
+                </button> 
+               </a>
             </div>
 
             <div class="subject-box">
                 <h2>Physics</h2>
-                <button>Start Quiz</button>
+                <a href="physics quiz.html" class="btn"> Start Quiz</a>
+                <!-- <div class="subject-box">
+    <h2>Physics</h2>
+
+    <a href="physics-quiz.html">
+        <button type="button" class="button">
+            Start Quiz
+        </button>
+    </a> -->
+                
             </div>
 
             <div class="subject-box">
                 <h2>Chemistry</h2>
-                <button>Start Quiz</button>
+                <a href="Chemistry.html" class="btn">Start Quiz</a>
             </div>
 
             <div class="subject-box">
                 <h2>Biology</h2>
-                <a href="english quiz.html"></a><button>Start Quiz</button>
+                <a href="biologyquiz.html" class="btn"  >Start Quiz</a>
             </div>
 
             <div class="subject-box">
                 <h2>Psychology</h2>
-                <button>Start Quiz</button>
+                
+                <a href="psychology.html" class="btn">Start Quiz</a>
             </div>
 
         </div>
